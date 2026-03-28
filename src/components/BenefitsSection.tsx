@@ -7,27 +7,27 @@ const benefits = [
   {
     icon: <Users className="w-7 h-7" strokeWidth={1.5} />,
     title: 'AI Agent Teams',
-    description: 'Specialized AI agents collaborate like a real dev team — from product managers to QA engineers.',
+    description: 'Specialized agents collaborate on user research, market analysis, and validation simultaneously, turning ideas into validated concepts in hours.',
   },
   {
     icon: <Code className="w-7 h-7" strokeWidth={1.5} />,
     title: 'Architecture & Code Generation',
-    description: 'Production-ready code with clean architecture, generated and reviewed by AI in seconds.',
+    description: 'Architecture agents design while code agents build in parallel, with version control maintaining full traceability to deployment-ready code.',
   },
   {
     icon: <ShieldCheck className="w-7 h-7" strokeWidth={1.5} />,
     title: 'Autonomous Quality Assurance',
-    description: 'Automated testing, code review, and bug detection before anything reaches production.',
+    description: 'Testing agents collaborate with quality and governance agents to run comprehensive tests and enforce standards automatically.',
   },
   {
     icon: <Rocket className="w-7 h-7" strokeWidth={1.5} />,
     title: 'Built-In Product Commercialisation',
-    description: 'Launch with payments, analytics, and growth tools already integrated from day one.',
+    description: 'Marketing, sales, pricing, and launch agents work together to create positioning, demos, revenue models, and launch assets.',
   },
   {
     icon: <Brain className="w-7 h-7" strokeWidth={1.5} />,
     title: 'Enterprise Product Intelligence',
-    description: 'Real-time insights into user behavior, performance metrics, and product health at scale.',
+    description: 'Context agents capture decisions while integration, security, and compliance agents maintain connections, controls, and audit trails.',
   },
 ];
 
@@ -51,7 +51,7 @@ export default function BenefitsSection() {
             Build smarter sites, faster
           </h2>
           <p className="text-base md:text-lg font-medium leading-[1.7em] max-w-[580px] mx-auto" style={{ color: 'var(--vs-text-muted)' }}>
-            Our AI-native platform gives you everything you need to go from concept to launch without the complexity.
+            Pre-optimized templates and AI tools that help founders launch bold, client winning sites without the usual grind.
           </p>
         </div>
 

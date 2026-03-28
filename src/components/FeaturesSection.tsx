@@ -6,31 +6,31 @@ import { Zap } from 'lucide-react';
 const features = [
   {
     title: 'AI-Assisted Page Builder',
-    description: 'Drag, drop, and let AI optimize your layouts in real-time for maximum conversion.',
+    description: 'Create complete, conversion-focused pages in seconds with our AI layout and copy suggestions no coding or Figma skills required.',
     gradient: 'linear-gradient(135deg, #f97518 0%, #e65f00 40%, #1e0d01 100%)',
     large: true,
   },
   {
     title: 'Pre-Built Portfolio Layouts',
-    description: 'Start with beautiful, conversion-optimized templates designed for every industry.',
+    description: 'Choose from expertly designed study and project templates to showcase.',
     gradient: 'linear-gradient(135deg, #4a90d9 0%, #2d6cb5 40%, #1e0d01 100%)',
     large: false,
   },
   {
     title: 'Clean, Modular Design System',
-    description: 'A consistent component library that scales with your brand and product needs.',
+    description: 'Every component is reusable, scalable and easy to customize startups.',
     gradient: 'linear-gradient(135deg, #00d4aa 0%, #00a88a 40%, #1e0d01 100%)',
     large: false,
   },
   {
     title: 'Real-time Contextual Product Intelligence',
-    description: 'Get actionable insights about user behavior and product performance as it happens.',
+    description: 'Context-aware AI agents know what to build for best conversion rates',
     gradient: 'linear-gradient(135deg, #9b59b6 0%, #7d3c98 40%, #1e0d01 100%)',
     large: false,
   },
   {
     title: 'Ship with Confidence',
-    description: 'Automated testing, staging environments, and one-click deployments to production.',
+    description: 'Forget dev handoffs. Everything\'s ready to go live, getting results immediately.',
     gradient: 'linear-gradient(135deg, #eba100 0%, #cc8a00 40%, #1e0d01 100%)',
     large: false,
   },
@@ -56,7 +56,7 @@ export default function FeaturesSection() {
             Smarter tools for faster launches
           </h2>
           <p className="text-base md:text-lg font-medium leading-[1.7em] max-w-[600px] mx-auto" style={{ color: 'var(--vs-text-muted)' }}>
-            Every feature is designed to reduce friction and help you ship products that users love.
+            Pre-built layouts and smart AI tools that help SaaS founders create standout high converting sites faster, cleaner, and hassle free.
           </p>
         </div>
 
