@@ -8,7 +8,7 @@ import { HelpCircle, ChevronDown } from 'lucide-react';
 const faqs = [
   {
     question: 'What can your AI Agents do?',
-    answer: 'Our AI agents handle the full product lifecycle — from architecture and code generation to design, testing, deployment, and even commercialisation. They work together like a real development team, with specialized agents for product management, frontend, backend, QA, DevOps, and growth.',
+    answer: 'Our proprietary AI agent are built to take care of your entire product lifecucle across product discovery, design, development, testing, marketing, sales, social media, and customer support using real-time contextual product intelligence.',
   },
   {
     question: 'Do I need technical knowledge to use your service?',
@@ -74,7 +74,7 @@ export default function FAQSection() {
         ref={ref}
         initial={{ opacity: 0, y: 60 }}
         animate={isVisible ? { opacity: 1, y: 0 } : {}}
-        transition={{ duration: 0.8, ease: 'easeOut' }}
+        transition={{ type: 'spring', stiffness: 400, damping: 80 }}
         className="max-w-[1136px] mx-auto"
       >
         <div className="grid grid-cols-1 lg:grid-cols-[380px_1fr] gap-12 lg:gap-16">
@@ -87,7 +87,7 @@ export default function FAQSection() {
               Frequently Asked Questions
             </h2>
             <p className="text-base font-medium leading-[1.7em] mb-8" style={{ color: 'var(--vs-text-muted)' }}>
-              Everything you need to know about VibeStack and how it can help you build better products.
+              From setup to support, here are the answers you need to launch faster with confidence.
             </p>
             <CTAButton text="Join Waitlist" />
           </div>

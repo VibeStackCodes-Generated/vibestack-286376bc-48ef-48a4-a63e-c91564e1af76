@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import SectionPill from './SectionPill';
-import CTAButton from './CTAButton';
 import { Flame, Check } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
@@ -10,38 +9,66 @@ const plans = [
     name: 'Starter',
     price: '$0',
     period: '/month',
-    description: 'Perfect for trying out VibeStack and building your first project.',
+    description: 'Discover what VibeStack can do for you to make your idea a reality',
     cta: 'outline' as const,
     highlight: false,
-    features: ['5 daily credits', 'Public projects', 'Unlimited collaborators', '5 vibestack.site domains', 'Cloud', 'Priority support'],
+    features: [
+      '5 daily credits (up to 30/month)',
+      'Public projects',
+      'Unlimited collaborators',
+      '5 vibestack.site domains',
+      'Cloud',
+      'Priority support',
+    ],
   },
   {
     name: 'Pro',
     price: '$25',
     period: '/month',
-    description: 'For creators and freelancers who need more power and flexibility.',
+    description: 'Designed for fast-moving teams building together in real time.',
     cta: 'outline' as const,
     highlight: false,
-    features: ['100 monthly credits', 'All AI agents', 'Unlimited domains', 'Custom domains', 'Remove badge', 'On-demand top-ups'],
+    features: [
+      '100 monthly credits',
+      'Access to all AI agents',
+      'Unlimited vibestack.site domains',
+      'Custom domains',
+      'Remove the VibeStack badge',
+      'On-demand credit top-ups',
+    ],
   },
   {
     name: 'Business',
     price: '$50',
     period: '/month',
-    description: 'For teams that need collaboration, security, and advanced features.',
+    description: 'Advanced controls and power features for growing departments',
     cta: 'orange' as const,
     highlight: true,
     badge: 'Save 20%',
-    features: ['Everything in Pro', 'Internal publish', 'SSO', 'Design templates', 'User roles & permissions', 'Security center'],
+    features: [
+      'Everything in Pro',
+      'Internal publish',
+      'SSO',
+      'Design templates',
+      'User roles & permissions',
+      'Security center',
+    ],
   },
   {
     name: 'Enterprise',
     price: 'Custom',
     period: '',
-    description: 'For organizations that need dedicated support and custom solutions.',
+    description: 'Built for large orgs needing flexibility, scale, and governance.',
     cta: 'outline' as const,
     highlight: false,
-    features: ['All Business features', 'Dedicated AI Strategist', 'Onboarding', 'Design systems', 'SCIM', 'Custom connectors'],
+    features: [
+      'All features in Business',
+      'Dedicated AI Strategist',
+      'Onboarding services',
+      'Design systems',
+      'SCIM',
+      'Support for custom connectors',
+    ],
   },
 ];
 
@@ -110,7 +137,7 @@ function PricingCard({ plan, index, isVisible }: { plan: typeof plans[0]; index:
     <motion.div
       initial={{ opacity: 0, y: 60 }}
       animate={isVisible ? { opacity: 1, y: 0 } : {}}
-      transition={{ delay: 0.1 * index, duration: 0.6 }}
+      transition={{ delay: 0.1 * index, type: 'spring', stiffness: 400, damping: 80 }}
       className="relative"
     >
       {plan.highlight ? (
@@ -135,7 +162,7 @@ export default function PricingSection() {
         ref={ref}
         initial={{ opacity: 0, y: 60 }}
         animate={isVisible ? { opacity: 1, y: 0 } : {}}
-        transition={{ duration: 0.8, ease: 'easeOut' }}
+        transition={{ type: 'spring', stiffness: 400, damping: 80 }}
         className="max-w-[1136px] mx-auto"
       >
         <div className="text-center mb-12">
@@ -145,8 +172,8 @@ export default function PricingSection() {
           <h2 className="font-geist font-medium text-[32px] md:text-[40px] lg:text-[44px] tracking-[-0.03em] leading-[1.1em] mb-4" style={{ color: 'var(--vs-text)' }}>
             Pick a plan. build smarter
           </h2>
-          <p className="text-base md:text-lg font-medium leading-[1.7em] max-w-[580px] mx-auto" style={{ color: 'var(--vs-text-muted)' }}>
-            Simple, transparent pricing that grows with your business. No hidden fees.
+          <p className="text-base md:text-lg font-medium leading-[1.7em] max-w-[620px] mx-auto" style={{ color: 'var(--vs-text-muted)' }}>
+            Choose a plan that scales with your vision. Built for solo founders, fast growing teams and modern SaaS agencies.
           </p>
         </div>
 

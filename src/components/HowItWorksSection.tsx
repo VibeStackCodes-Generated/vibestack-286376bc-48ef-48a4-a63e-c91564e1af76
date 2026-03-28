@@ -7,17 +7,17 @@ const steps = [
   {
     icon: <LayoutTemplate className="w-6 h-6" strokeWidth={1.5} />,
     title: 'Pick a template',
-    description: 'Guide the agent to understand your specific needs and project requirements.',
+    description: 'Guide the agent to understand your specific needs',
   },
   {
     icon: <Settings className="w-6 h-6" strokeWidth={1.5} />,
     title: 'AI Agent Team',
-    description: 'See our proprietary agents bring your idea to life with production-ready code.',
+    description: 'See our proprietary agents bring your idea to life',
   },
   {
     icon: <Globe className="w-6 h-6" strokeWidth={1.5} />,
     title: 'Launch your site',
-    description: 'Across all regions for superfast user experience and global reach.',
+    description: 'Across all regions for superfast user experience',
   },
 ];
 
@@ -44,7 +44,7 @@ export default function HowItWorksSection() {
         ref={ref}
         initial={{ opacity: 0, y: 60 }}
         animate={isVisible ? { opacity: 1, y: 0 } : {}}
-        transition={{ duration: 0.8, ease: 'easeOut' }}
+        transition={{ type: 'spring', stiffness: 400, damping: 80 }}
         className="max-w-[1136px] mx-auto"
       >
         <div className="text-center mb-16">
@@ -74,7 +74,7 @@ export default function HowItWorksSection() {
                 key={i}
                 initial={{ opacity: 0, y: 40 }}
                 animate={isVisible ? { opacity: 1, y: 0 } : {}}
-                transition={{ delay: 0.2 + i * 0.15, duration: 0.6 }}
+                transition={{ delay: 0.2 + i * 0.15, type: 'spring', stiffness: 400, damping: 80 }}
                 className="text-center"
               >
                 {/* Icon circle */}

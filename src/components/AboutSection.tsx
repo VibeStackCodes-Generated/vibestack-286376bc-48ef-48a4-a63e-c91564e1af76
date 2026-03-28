@@ -78,7 +78,7 @@ export default function AboutSection() {
         ref={ref}
         initial={{ opacity: 0, y: 60 }}
         animate={isVisible ? { opacity: 1, y: 0 } : {}}
-        transition={{ duration: 0.8, ease: 'easeOut' }}
+        transition={{ type: 'spring', stiffness: 400, damping: 80 }}
         className="max-w-[1136px] mx-auto relative"
       >
         <div className="mb-8">

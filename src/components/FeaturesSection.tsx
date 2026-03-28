@@ -45,7 +45,7 @@ export default function FeaturesSection() {
         ref={ref}
         initial={{ opacity: 0, y: 60 }}
         animate={isVisible ? { opacity: 1, y: 0 } : {}}
-        transition={{ duration: 0.8, ease: 'easeOut' }}
+        transition={{ type: 'spring', stiffness: 400, damping: 80 }}
         className="max-w-[1136px] mx-auto"
       >
         <div className="text-center mb-12">
@@ -66,7 +66,7 @@ export default function FeaturesSection() {
           <motion.div
             initial={{ opacity: 0, y: 60 }}
             animate={isVisible ? { opacity: 1, y: 0 } : {}}
-            transition={{ delay: 0.1, duration: 0.6 }}
+            transition={{ delay: 0.1, type: 'spring', stiffness: 400, damping: 80 }}
             className="lg:col-span-2 rounded-[20px] border border-white overflow-hidden hover:shadow-lg transition-shadow duration-300"
             style={{ background: 'var(--vs-near-white)' }}
           >
@@ -84,7 +84,7 @@ export default function FeaturesSection() {
           <motion.div
             initial={{ opacity: 0, y: 60 }}
             animate={isVisible ? { opacity: 1, y: 0 } : {}}
-            transition={{ delay: 0.2, duration: 0.6 }}
+            transition={{ delay: 0.2, type: 'spring', stiffness: 400, damping: 80 }}
             className="rounded-[20px] border border-white overflow-hidden hover:shadow-lg transition-shadow duration-300"
             style={{ background: 'var(--vs-near-white)' }}
           >
@@ -104,7 +104,7 @@ export default function FeaturesSection() {
               key={i}
               initial={{ opacity: 0, y: 60 }}
               animate={isVisible ? { opacity: 1, y: 0 } : {}}
-              transition={{ delay: 0.3 + i * 0.1, duration: 0.6 }}
+              transition={{ delay: 0.3 + i * 0.1, type: 'spring', stiffness: 400, damping: 80 }}
               className="rounded-[20px] border border-white overflow-hidden hover:shadow-lg transition-shadow duration-300"
               style={{ background: 'var(--vs-near-white)' }}
             >

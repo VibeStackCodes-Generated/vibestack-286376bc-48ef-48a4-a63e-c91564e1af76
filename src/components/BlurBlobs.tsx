@@ -24,7 +24,7 @@ export default function BlurBlobs() {
           height: 400,
           top: '30%',
           left: '20%',
-          background: '#fe83f2',
+          background: '#fe83f1',
           filter: 'blur(100px)',
           borderRadius: 2000,
           opacity: 0.1,

@@ -40,7 +40,7 @@ export default function BenefitsSection() {
         ref={ref}
         initial={{ opacity: 0, y: 60 }}
         animate={isVisible ? { opacity: 1, y: 0 } : {}}
-        transition={{ duration: 0.8, ease: 'easeOut' }}
+        transition={{ type: 'spring', stiffness: 400, damping: 80 }}
         className="max-w-[1136px] mx-auto"
       >
         <div className="text-center mb-12">
@@ -61,7 +61,7 @@ export default function BenefitsSection() {
               key={i}
               initial={{ opacity: 0, y: 60 }}
               animate={isVisible ? { opacity: 1, y: 0 } : {}}
-              transition={{ delay: 0.1 * i, duration: 0.6, ease: 'easeOut' }}
+              transition={{ delay: 0.1 * i, type: 'spring', stiffness: 400, damping: 80 }}
               className={`p-[30px] rounded-[20px] border border-white hover:shadow-lg transition-shadow duration-300 ${
                 i >= 3 ? 'lg:col-span-1' : ''
               }`}
